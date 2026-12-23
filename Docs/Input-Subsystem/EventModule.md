@@ -131,4 +131,4 @@ Get the current event off the queue.
 
 `Integer`
 
-[List of Event Types](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Input-Subsystem/EventModule.md#constants)
+[List of Event Types](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Input-Subsystem/EventModule.md#constants)
