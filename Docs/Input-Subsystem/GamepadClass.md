@@ -150,7 +150,14 @@ Reinitialize the SDL mapping database to its initial state.
 ### Definition
 
 ```ruby
+# Without Block
+
 Gamepad.open which
+
+# With Block
+
+Gamepad.open which do |gamepad|
+end
 ```
 
 ### Without block
