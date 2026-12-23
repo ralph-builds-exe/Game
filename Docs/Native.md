@@ -29,7 +29,7 @@ bool NativeEntryPoint(mrb_state *mrb, SDL_Window *window, SDL_Renderer *renderer
 Return: `true` or `false`
 
 If `NativeEntryPoint()` returns `false`, The Game Platform handles the error and exits.
-See [`Docs/Internals.md`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Internal.md) and check the *Basic Structure* section for details on how The Game Platform exits.
+See [`Docs/Internals.md`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Internal.md) and check the *Basic Structure* section for details on how The Game Platform exits.
 
 ***DO NOT FREE ANY OF THESE POINTERS! THEY BELONG TO THE GAME PLATFORM!!!!***
 
@@ -42,7 +42,7 @@ void NativeExitPoint(mrb_state *mrb)
 
 ### Understanding the Internals
 
-It's helpful for any NDK developers to understand The Game Platform's internals, so check out [`Docs/Internals.md`](https://github.com/ralph-builds-exe/Platform/blob/stable/Docs/Internal.md).
+It's helpful for any NDK developers to understand The Game Platform's internals, so check out [`Docs/Internals.md`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Internal.md).
 
 ### Reference Documentation
 
