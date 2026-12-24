@@ -98,7 +98,7 @@ int main(int argument_counter, char *argument_values[]) {
             DefineInputModule          (mrb);
         }
 
-        IGNORE_RETURN RunPlatform();
+        IGNORE_RETURN RunGame();
     }
 
     status_error = IsErrorSet();

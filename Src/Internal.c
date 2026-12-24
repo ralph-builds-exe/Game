@@ -191,7 +191,7 @@ void QuitInternal(void) {
 // Game Entry Point Functions
 
 PUBLIC
-bool RunPlatform(void) {
+bool RunGame(void) {
     char      *script = NULL;
     BufferSize size   = 0;
 

@@ -46,6 +46,6 @@ void QuitInternal(void);
 // Entry Point Functions
 
 PUBLIC
-bool RunPlatform(void);
+bool RunGame(void);
 
 #endif /*INTERNAL_H*/
