@@ -2,7 +2,7 @@
 
 ### Native API
 
-The Native API is entirely in header files and depends on **SDL3**, **SDL3_mixer**, **physfs**, and **platform-mruby**.
+The Native API is entirely in header files and depends on **SDL3**, **SDL3_mixer**, **physfs**, and **game-mruby**.
 
 ### Entry and Exit Points
 
