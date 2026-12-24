@@ -24,7 +24,7 @@ The `Src/Main.c` file is the central file in the internals.
 2) Get all pointers initialized by `InitInternal()` so that they can be passed to the following procedures to define
 and implement The Game Platform API.
 3) If the subsystem is enabled, then it calls the subsystem's definition procedures.
-4) `RunPlatform()` loads the entry point script(by default is `Start.rb`.)
+4) `RunGame()` loads the entry point script(by default is `Start.rb`.)
  + Your whole program is defined in that script, as well as any other scripts it loads in.
  + Native runtime binaries can also be loaded in here to define parts of your program.
 5) If any error occurs, The Game Platform stops and `HandleError()` is called to either pop up a message box or log an error
