@@ -298,3 +298,7 @@ how other parts work.
 
 + **YAGNI (You Aren't Gonna Need It)** - Don't build machinery for hypothetical requirements because every unnecessary feature
 becomes something future programmers must understand and maintain.
+
+### Further Reading
+
+[Basic Understanding](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Basic-Understanding.md)
