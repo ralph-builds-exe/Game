@@ -62,3 +62,8 @@ appealing to you, then give it try! Game development should be fun, and should b
 Why does one need the latest and "greatest" metal to play or develop games anyway? Games on our old GameBoys were more fun
 than many of these pay-to-win, lootbox-driven games of today! Screw DRM! Game should be shareable between friends(although
 I wouldn't trust randos online, unless it's coming from a trusted platform or vendor)! Anyways happy hacking!
+
+
+### Further Reading
+
+[CONTRIBUTING](https://github.com/ralph-builds-exe/Game/blob/stable/CONTRIBUTING.md)
