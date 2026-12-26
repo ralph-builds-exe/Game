@@ -53,6 +53,7 @@ mrb_value load_mrb(mrb_state *mrb, mrb_value self) {
     char       *internal_path = NULL;
     char       *script        = NULL;
     BufferSize  size          = 0;
+    mrb_value   value         = {0};
 
     IGNORE_RETURN mrb_get_args(mrb, "S", &external_path);
 
@@ -64,19 +65,19 @@ mrb_value load_mrb(mrb_state *mrb, mrb_value self) {
     }
 
     if(HasExtname(internal_path, ".rb")) {
-        IGNORE_RETURN mrb_load_string(mrb, script);
+        value = mrb_load_string(mrb, script);
     }
     else {
         SAVE_ARENA(mrb, arena_index);
 
-        IGNORE_RETURN mrb_load_irep_buf(mrb, script, size);
+        value = mrb_load_irep_buf(mrb, script, size);
 
         RESTORE_ARENA(mrb, arena_index);
     }
 
     FreeBuffer(script);
 
-    return mrb_nil_value();
+    return value;
 }
 
 PRIVATE
