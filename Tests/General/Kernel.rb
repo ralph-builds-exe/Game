@@ -39,7 +39,7 @@ def constants_values?
   EXECUTABLE_NAME.eql?('../../game')                             &&
   ARGV.join(' ').eql?('-foo -bar')                               &&
   MAJOR.eql?('0')                                                &&
-  MINOR.eql?('1')                                                &&
+  MINOR.eql?('2')                                                &&
   PATCH.eql?('0')                                                &&
   RELEASE_TYPE.eql?('')                                          &&
   COPYRIGHT.eql?('MIT LICENSE - Copyright (c) 2026 Ralph Desir') &&
