@@ -90,7 +90,22 @@ constants, etc.)
 
 ### Return
 
-`nil`
+`Object`
+
+It returns whatever the last statement was, for example:
+
+```ruby
+# This script is called Foo.rb.
+
+class Foo
+end
+
+Foo.new
+```
+
+```ruby
+load_mrb 'Foo.rb' # Return an instance of Foo.
+```
 
 ---
 
