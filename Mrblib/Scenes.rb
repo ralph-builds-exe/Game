@@ -25,15 +25,15 @@ module ::Scenes
   @data  = {}
 
   def self.update
-    @scene&.before_update
+    @scene&.before_update if @scene.respond_to? :before_update
 
-    Renderer.update
+    Renderer.refresh
 
     @scene&.update
 
     Renderer.draw
 
-    @scene&.after_update
+    @scene&.after_update if @scene.respond_to? :after_update
   end
 
   def self.goto(scene, with_this: data={})

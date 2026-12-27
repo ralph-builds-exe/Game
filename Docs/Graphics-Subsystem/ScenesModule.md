@@ -40,8 +40,7 @@ class SceneA
     def initialize(data={})
     end
 
-    # Everything below is optional.
-
+    # OPTIONAL
     # For any pre processing that needs to be done before draw is sent to Renderer.
     # For example: saving a screenshot to disk.
     def before_update
@@ -51,6 +50,7 @@ class SceneA
     def update
     end
 
+    # OPTIONAL
     # For any post processing that needs to be done after draw is sent to Renderer.
     def after_update
     end
@@ -82,15 +82,15 @@ module ::Scenes
   @scene = nil
 
   def self.update
-    @scene&.before_update
+    @scene&.before_update if @scene.respond_to? :before_update
 
-    Renderer.update
+    Renderer.refresh
 
     @scene&.update
 
     Renderer.draw
 
-    @scene&.after_update
+    @scene&.after_update if @scene.respond_to? :after_update
   end
 end
 ```

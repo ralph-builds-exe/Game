@@ -40,7 +40,7 @@ def constants_values?
   ARGV.join(' ').eql?('-foo -bar')                               &&
   MAJOR.eql?('0')                                                &&
   MINOR.eql?('3')                                                &&
-  PATCH.eql?('0')                                                &&
+  PATCH.eql?('1')                                                &&
   RELEASE_TYPE.eql?('')                                          &&
   COPYRIGHT.eql?('MIT LICENSE - Copyright (c) 2026 Ralph Desir') &&
   NATIVE_LOAD_COUNT_MAX.eql?(50)

@@ -14,15 +14,24 @@ end
 class SceneA
   def initialize(data={})
   end
+
+  def update
+  end
 end
 
 class SceneB
   def initialize(data={})
   end
+
+  def update
+  end
 end
 
 class SceneC
   def initialize(data={})
+  end
+
+  def update
   end
 end
 
@@ -94,6 +103,16 @@ send_test :found_at => PATH_SCENES_SCRIPT, :within_block => :methods? do
 
   failure? methods_kinds?,  :message => 'Method is the wrong kind!'
   failure? methods_values?, :message => 'Method is the wrong value!'
+
+  PASSING
+end
+
+send_test :found_at => PATH_SCENES_SCRIPT, :within_block => :rendering? do
+  simulate_main_loop do
+    Scenes.update
+
+    break
+  end
 
   PASSING
 end
