@@ -4,6 +4,7 @@
 #include "Array.c"
 #include "Integer.c"
 #include "Input.c"
+#include "Scenes.c"
 
 #define GRAPHICS_ENABLED(environment) !SDL_GetEnvironmentVariable(environment, GAME_NO_GRAPHICS_NAME)
 #define INPUTS_ENABLED(environment)   !SDL_GetEnvironmentVariable(environment, GAME_NO_INPUTS_NAME)
@@ -22,6 +23,11 @@ void ExtendIntegerClass(mrb_state *mrb) {
 PRIVATE SDL_INLINE
 void DefineInputModule(mrb_state *mrb) {
     IGNORE_RETURN mrb_load_irep(mrb, Input_symbol);
+}
+
+PRIVATE SDL_INLINE
+void DefineScenesModule(mrb_state *mrb) {
+    IGNORE_RETURN mrb_load_irep(mrb, Scenes_symbol);
 }
 
 int main(int argument_counter, char *argument_values[]) {
@@ -70,6 +76,7 @@ int main(int argument_counter, char *argument_values[]) {
             DefineSpriteClass   (mrb, renderer);
             DefineCameraClass   (mrb, renderer);
             DefineCursorClass   (mrb, window);
+            DefineScenesModule  (mrb);
         }
 
         if(AUDIO_ENABLED(environment)) {
