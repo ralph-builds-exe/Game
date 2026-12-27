@@ -64,8 +64,7 @@ end
 + [`Scenes.update`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md#definition)
 + [`Scenes.goto`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md#definition-1)
 + [`Scenes.call`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md#definition-2)
-+ [`Scenes.return`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md#definition-3)
-+ [`Scenes.current`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md#definition-4)
++ [`Scenes.current`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md#definition-3)
 
 ---
 
