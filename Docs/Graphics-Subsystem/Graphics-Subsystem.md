@@ -7,6 +7,7 @@ The Graphics Subsystem defines the following classes and modules:
 + Modules
     + [`Window`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/WindowModule.md)
     + [`Renderer`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/RendererModule.md)
+    + [`Scenes`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/ScenesModule.md)
 + Classes
     + [`Point`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/PointClass.md)
     + [`Rect`](https://github.com/ralph-builds-exe/Game/blob/stable/Docs/Graphics-Subsystem/RectClass.md)
