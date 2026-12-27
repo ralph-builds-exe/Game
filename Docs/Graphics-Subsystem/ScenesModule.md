@@ -15,19 +15,19 @@ Scenes.call next_scene, with_this: data
 When data is being passed back to a returning scene, you can pass data back to the returning scene like this:
 
 ```ruby
-Scene.return from: SceneSave, with_this: data
+Scenes.return from: SceneSave, with_this: data
 ```
 
 Once returning back from the scene a clone of that data can be retrieved like this:
 
 ```ruby
-Scene.return_data
+Scenes.return_data
 ```
 
 In the returning scene once the data is returned, you must clear the data like this:
 
 ```ruby
-Scene.clear_return_data
+Scenes.clear_return_data
 ```
 
 This is useful for avoiding using data that may have been set previously, but isn't needed currently.
@@ -82,7 +82,7 @@ module ::Scenes
   @scene = nil
 
   def self.update
-    @scene&.before_update if @scene.respond_to? :before_update
+    @scene&.before_update if @Scenes.respond_to? :before_update
 
     Renderer.refresh
 
@@ -90,7 +90,7 @@ module ::Scenes
 
     Renderer.draw
 
-    @scene&.after_update if @scene.respond_to? :after_update
+    @scene&.after_update if @Scenes.respond_to? :after_update
   end
 end
 ```
@@ -107,7 +107,7 @@ end
 Scenes.goto scene, with_this: data
 ```
 
-Performs a direct transition to the specified `scene`. Optionally you can send `data` with the specified scene.
+Performs a direct transition to the specified `scene`. Optionally you can send `data` with the specified Scenes.
 
 ### Return
 
@@ -122,7 +122,7 @@ Scenes.call scene, with_this: data
 ```
 
 Performs a transition to the specified `scene` by pushing the current scene to an internal stack. This means that scene can
-be returned to, using: `Scenes.return`. Optionally you can send `data` with the specified scene.
+be returned to, using: `Scenes.return`. Optionally you can send `data` with the specified Scenes.
 
 You can inspect the stack by using: `Scenes.stack` and `Scenes.empty?`.
 
@@ -138,7 +138,7 @@ You can inspect the stack by using: `Scenes.stack` and `Scenes.empty?`.
 Scenes.current
 ```
 
-Get the current scene.
+Get the current Scenes.
 
 ### Return
 
