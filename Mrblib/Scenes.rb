@@ -1,23 +1,5 @@
 # MIT LICENSE - Copyright (c) Ralph Desir 2026
 # Description: A scene manager for scene transition handling.
-#
-# Scene manages the high-level flow control of the game, for example:
-#
-# Scene.call next_scene, with_this: data
-#
-# When data is being passed back to a returning scene, you can pass data back to the returning scene like this: 
-#
-# Scene.return from: SceneSave, with_this: data
-#
-# Once returning back from the scene a clone of that data can be retrieved like this:
-#
-# Scene.return_data
-#
-# In the returning scene once the data is returned, you must clear the data like this:
-#
-# Scene.clear_return_data
-#
-# This is useful for avoiding using data that may have been set previously, but isn't needed currently.
 
 module ::Scenes
   @scene = nil
