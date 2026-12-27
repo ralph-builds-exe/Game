@@ -82,7 +82,7 @@ module ::Scenes
   @scene = nil
 
   def self.update
-    @scene&.before_update if @Scenes.respond_to? :before_update
+    @scene&.before_update if @scene.respond_to? :before_update
 
     Renderer.refresh
 
@@ -90,7 +90,7 @@ module ::Scenes
 
     Renderer.draw
 
-    @scene&.after_update if @Scenes.respond_to? :after_update
+    @scene&.after_update if @scene.respond_to? :after_update
   end
 end
 ```
