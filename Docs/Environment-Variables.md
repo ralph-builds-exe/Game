@@ -9,23 +9,23 @@ Environment Variables are used to setup conditions for the program, such as _"ru
 
 You can set them ahead of The Platform command like this:
 ```sh
-GAME_PHYSFS_ARCHIVE="Example.7z" platform
+GAME_PHYSFS_ARCHIVE="Example.7z" game
 ```
 
 ```sh
-GAME_START_PATH="Launch.mrb" platform
+GAME_START_PATH="Launch.mrb" game
 ```
 
 ```sh
-GAME_NO_GRAPHICS=true platform
+GAME_NO_GRAPHICS=true game
 ```
 
 ```sh
-GAME_NO_INPUTS=true platform
+GAME_NO_INPUTS=true game
 ```
 
 ```sh
-GAME_NO_AUDIO=true platform
+GAME_NO_AUDIO=true game
 ```
 
 ### Environment Variables
